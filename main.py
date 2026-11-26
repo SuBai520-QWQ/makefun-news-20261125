@@ -3,7 +3,9 @@
 Writes the entry poster to /output/entry.png. The poster (entry.png in
 this repository, a JPEG under a .png name, which the gate accepts) sums
 up the world news of Wednesday 25 November 2026 as a one-page front
-page. The program runs offline and deterministically: both runs copy
+page: the Shenzhou-24 launch with Pakistan's first astronaut as the
+lead story, with Riyadh, Cairo, Nvidia, Spain and Ukraine below the
+fold. The program runs offline and deterministically: both runs copy
 the same bytes.
 """
 
